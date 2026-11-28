@@ -1,4 +1,5 @@
 Using Excel Power Query, Tables are loaded into Power Query. Intially, we created only connection.
+
 For Jan, Feb, Mar table 
 - we had the exact column names, so we used applied steps as reusable function for cleaning the Feb and Mar tables once we are done with Jan table.
 For Customer table, 
