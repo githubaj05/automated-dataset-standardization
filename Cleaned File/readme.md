@@ -7,6 +7,8 @@ For Customer table,
 - we changed the datatype to Text in CustomerID column, also we had to replace a value to the required result
 - Also, for handling inconsistent date format in the UpdatedDate column, we used "using locale" for changing the datatype to 'Date'.
 
+After all the data cleaning and data transformation, we appended feb and mar table over jan, so that sales data can be analysed using a single data.
+
 Then after Data Validation, we loaded our cleaned data tables into separate worksheets directly into excel with tables names
 - Jan_cleaned
 - Feb_cleaned
